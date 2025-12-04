@@ -2,12 +2,12 @@ train: ../train/images
 val: ../valid/images
 test: ../test/images
 
-nc: 7
+nc: 5
 names: ['Eyes_closed', 'Eyes_open', 'Normal_face', 'Talking', 'Yawning']
 
 roboflow:
   workspace: d-n-u8e0f
   project: driver-drowsiness-6irah-a44le
-  version: 2
+  version: 3
   license: CC BY 4.0
-  url: https://universe.roboflow.com/d-n-u8e0f/driver-drowsiness-6irah-a44le/dataset/2
+  url: https://universe.roboflow.com/d-n-u8e0f/driver-drowsiness-6irah-a44le/dataset/3
